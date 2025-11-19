@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Team — Umshini Engineering</title>
+
+  <link rel="stylesheet" href="styles.css" />
+  <script src="main.js" defer></script>
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header class="site-header glass-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <h1>Umshini Engineering</h1>
+        <p class="tag">Our Team</p>
+      </div>
+
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="team.html" class="active">Team</a>
+        <a href="mission.html">Mission</a>
+        <a href="values.html">Values</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <button class="menu-toggle">☰</button>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="team-hero fade-up">
+    <div class="container">
+      <h2 class="page-title">Our Strength Is Our People</h2>
+      <p class="page-lead">
+        From master artisans to experienced engineers — our team brings passion, precision,
+        and unstoppable commitment to excellence.
+      </p>
+    </div>
+
+    <div class="hero-shape shape-a"></div>
+    <div class="hero-shape shape-b"></div>
+  </section>
+
+  <!-- MAIN -->
+  <main class="container page team-page">
+
+    <!-- TEAM GRID -->
+    <section class="grid team-grid fade-up">
+
+      <div class="team-box card team-card">
+        <img src="https://images.unsplash.com/photo-1581091870627-3c1c2b78a01e?auto=format&fit=crop&w=600&q=60" alt="Leadership Team">
+        <h3>Leadership Team</h3>
+        <p>
+          Experienced artisans and engineers with hands-on knowledge of industrial operations.
+          They lead with strategy, discipline and deep technical understanding.
+        </p>
+      </div>
+
+      <div class="team-box card team-card">
+        <img src="https://images.unsplash.com/photo-1581092334707-898d143aa581?auto=format&fit=crop&w=600&q=60" alt="Workshop Team">
+        <h3>Workshop Team</h3>
+        <p>
+          Highly skilled tradespeople responsible for fabrication, machining, welding and
+          component restoration. Precision is their language.
+        </p>
+      </div>
+
+      <div class="team-box card team-card">
+        <img src="https://images.unsplash.com/photo-1581091215367-87bddf0d5465?auto=format&fit=crop&w=600&q=60" alt="Safety Team">
+        <h3>Safety & Compliance</h3>
+        <p>
+          A dedicated safety officer supported by trained personnel ensures all operations meet
+          QHSE standards — no compromise.
+        </p>
+      </div>
+
+    </section>
+
+    <!-- VALUES POPUP BUTTON -->
+    <section class="center fade-up">
+      <button class="btn primary" onclick="openPopup('teamValuesPopup')">Our Team Values</button>
+    </section>
+
+    <!-- POPUP -->
+    <div id="teamValuesPopup" class="modal" aria-hidden="true">
+      <div class="modal-dialog">
+        <button class="modal-close" onclick="closePopup('teamValuesPopup')">✕</button>
+        <h3>Team Values</h3>
+        <ul class="popup-list">
+          <li>Commitment to safety and quality</li>
+          <li>Hands-on problem solving</li>
+          <li>24/7 operational readiness</li>
+          <li>Continuous learning and improvement</li>
+        </ul>
+      </div>
+    </div>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© Umshini Engineering — Powered by People</p>
+    </div>
+  </footer>
+
+</body>
+</html>

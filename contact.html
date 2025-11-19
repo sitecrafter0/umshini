@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contact — Umshini Engineering</title>
+
+  <link rel="stylesheet" href="styles.css" />
+  <script src="main.js" defer></script>
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header class="site-header glass-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <h1>Umshini Engineering</h1>
+        <p class="tag">Contact Us</p>
+      </div>
+
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="team.html">Team</a>
+        <a href="mission.html">Mission</a>
+        <a href="values.html">Values</a>
+        <a href="contact.html" class="active">Contact</a>
+      </nav>
+
+      <button class="menu-toggle">☰</button>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="contact-hero fade-up">
+    <div class="container">
+      <h2 class="page-title">Let’s Talk Engineering</h2>
+      <p class="page-lead">
+        Whether you need a quote, a consultation, or immediate support — our team is ready.
+      </p>
+    </div>
+
+    <div class="hero-shape shape-a"></div>
+    <div class="hero-shape shape-b"></div>
+  </section>
+
+  <!-- MAIN -->
+  <main class="container page contact-page">
+
+    <!-- CONTACT DETAILS -->
+    <section class="card contact-info fade-up">
+      <h3>Contact Information</h3>
+
+      <p><strong>Address:</strong> 35 Kabelring, Alton, Richards Bay</p>
+
+      <p>
+        <strong>Office:</strong> 035 797 3086<br>
+        <strong>Fax:</strong> 035 797 3087<br>
+        <strong>Cell:</strong> 082 924 2720
+      </p>
+
+      <p>
+        <strong>Email:</strong> 
+        <a href="mailto:info@umshini.example">info@umshini.example</a>
+      </p>
+    </section>
+
+    <!-- CONTACT FORM -->
+    <section class="card contact-form-card fade-up">
+      <h3>Send Us a Message</h3>
+
+      <form id="contactForm" onsubmit="submitContact(event)">
+        <label>Name
+          <input type="text" id="c-name" required>
+        </label>
+
+        <label>Email
+          <input type="email" id="c-email" required>
+        </label>
+
+        <label>Message
+          <textarea id="c-message" rows="6" required></textarea>
+        </label>
+
+        <div class="form-actions">
+          <button type="submit" class="btn primary">Send Message</button>
+          <button type="reset" class="btn ghost">Reset</button>
+        </div>
+      </form>
+    </section>
+
+    <!-- MAP or VISUAL -->
+    <section class="map-display fade-up">
+      <img src="https://images.unsplash.com/photo-1506544777-55f24f4a8b67?auto=format&fit=crop&w=1200&q=60"
+           alt="Richards Bay industrial area map"
+           class="map-img">
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© Umshini Engineering — We’re Here to Support You</p>
+    </div>
+  </footer>
+
+</body>
+</html>

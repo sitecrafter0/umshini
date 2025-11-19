@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Services — Umshini Engineering</title>
+
+  <link rel="stylesheet" href="styles.css" />
+  <script src="main.js" defer></script>
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header class="site-header glass-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <h1>Umshini Engineering</h1>
+        <p class="tag">Our Services</p>
+      </div>
+
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html" class="active">Services</a>
+        <a href="team.html">Team</a>
+        <a href="mission.html">Mission</a>
+        <a href="values.html">Values</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <button class="menu-toggle">☰</button>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="services-hero fade-up">
+    <div class="container">
+      <h2 class="page-title">Engineered for Performance. Built to Last.</h2>
+      <p class="page-lead">
+        We offer a complete suite of engineering, fabrication, maintenance, and
+        industrial repair solutions — tailored for demanding environments.
+      </p>
+    </div>
+
+    <div class="hero-shape shape-a"></div>
+    <div class="hero-shape shape-b"></div>
+  </section>
+
+  <!-- MAIN -->
+  <main class="container page services-page">
+
+    <!-- SERVICE GRID -->
+    <section class="grid services-grid fade-up">
+
+      <div class="service-box card service-card">
+        <div class="service-icon">🛠️</div>
+        <h3>Mechanical Fabrication</h3>
+        <p>
+          Precision fabrication, machining and welding for industrial components,
+          replacement parts and specialised assemblies.
+        </p>
+      </div>
+
+      <div class="service-box card service-card">
+        <div class="service-icon">🏭</div>
+        <h3>Plant Maintenance</h3>
+        <p>
+          Planned shutdowns, on-site maintenance and emergency response —
+          backed by qualified teams and strict safety protocols.
+        </p>
+      </div>
+
+      <div class="service-box card service-card">
+        <div class="service-icon">📐</div>
+        <h3>Project Engineering</h3>
+        <p>
+          From concept to commissioning — turnkey engineering solutions,
+          including design, fabrication, installation and testing.
+        </p>
+      </div>
+
+      <div class="service-box card service-card">
+        <div class="service-icon">🔥</div>
+        <h3>Industrial Welding & Repairs</h3>
+        <p>
+          Certified welding procedures (ARC, MIG, TIG) and mobile repair teams
+          for high-stress industrial applications.
+        </p>
+      </div>
+
+      <div class="service-box card service-card">
+        <div class="service-icon">🔧</div>
+        <h3>Machine Overhauls</h3>
+        <p>
+          Complete overhauls, strip-and-assess, line boring, refurbishment and
+          precision engineering for extended equipment lifespan.
+        </p>
+      </div>
+
+      <div class="service-box card service-card">
+        <div class="service-icon">🧪</div>
+        <h3>QHSE Compliance & Auditing</h3>
+        <p>
+          Quality, Health, Safety and Environmental systems aligned with industry
+          standards and client-specific requirements.
+        </p>
+      </div>
+
+    </section>
+
+    <!-- CTA BANNER -->
+    <section class="cta-card fade-up">
+      <h3>Need a custom engineering solution?</h3>
+      <p>Our team is ready to deliver fast, effective and sustainable service.</p>
+      <button class="btn primary" onclick="openPopup('quotePopup')">Request a Quote</button>
+    </section>
+
+    <!-- QUOTE POPUP -->
+    <div id="quotePopup" class="modal" aria-hidden="true">
+      <div class="modal-dialog">
+        <button class="modal-close" onclick="closePopup('quotePopup')">✕</button>
+        <h3>Request a Quote</h3>
+
+        <form id="quoteForm" onsubmit="submitQuote(event)">
+          <label>Name<input type="text" id="q-name" required></label>
+          <label>Email<input type="email" id="q-email" required></label>
+          <label>Project Details<textarea id="q-details" rows="5" required></textarea></label>
+
+          <div class="form-actions">
+            <button type="submit" class="btn primary">Send</button>
+            <button type="button" class="btn ghost" onclick="closePopup('quotePopup')">Cancel</button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© Umshini Engineering — Precision. Quality. Reliability.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
